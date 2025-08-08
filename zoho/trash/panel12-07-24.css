@@ -1,0 +1,92 @@
+*{
+box-sizing:box-border;
+}
+body{
+display:flex;
+min-height:100vh;
+}
+
+#left{
+text-align:center;
+width:20%;
+background:#999999;
+position:absolute;
+top:10.2%;
+height:145%;
+}
+
+#right{
+background:#FFFFFF;
+}
+#left a,i{
+padding-top:12px;
+display:block;
+text-decoration:none;
+color:black;
+}
+.dropdown-content a, .home a{
+color:black;
+}
+#left li:hover,#left a:hover{
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+#form{
+position:absolute;
+right:30%;
+bottom:50%;
+}
+ul{
+list-style:none;
+}
+ul.dropdown{
+display:relative;
+}
+.dropdown-content{
+display:none;
+position:absolute;
+width:200px;
+}
+ul.dropdown:hover div.dropdown-content{
+display:block;
+}
+span.arrow-icon-for-dropdown {
+padding-top: 0px;
+margin-left: 40px; 	
+font-size: 24px;
+position: absolute;
+}
+.header{
+background:#999999;
+width:100%;
+height:10%;
+top:0.3%;
+}
+.header a{
+color:black;
+text-decoration:none;
+}
+.logout a{
+float: right;
+margin-top: -17px;
+font-weight:bold;
+margin-right: 17px;
+}
+.login a{
+font-weight:bold;
+margin-left: 30px;
+}
+ul.dropdown hr{
+width:118%;
+margin-left: -38px;
+}
+.popup_message_for_session{
+position:absolute;
+left:47%;
+color:brown;
+border: 2px solid #4B371C;
+background: white;
+padding: 2px 2px;
+border-radius: 3px;
+}

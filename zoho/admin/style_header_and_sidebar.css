@@ -1,0 +1,134 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Basic styling for the admin panel layout */
+
+body {
+    font-family: Helvetica,Roboto;
+    background-color: ;
+	font-size:20px;
+}
+
+.admin-panel {
+    display: flex;
+    flex-direction: row;
+    height: 100%;; /* Full viewport height */
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #404040;
+    color: #fff;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    height: 100vh;
+    top: 8.93%;
+	
+}
+
+.sidebar h2 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.sidebar ul li a:hover {
+    background-color: #555;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+}
+
+.main-content header {
+    margin-bottom: 20px;
+}
+
+.main-content header h1 {
+    font-size: 2em;
+}
+
+.content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+div.dropdown-list{
+display:none;
+position:absolute;
+background-color: #333;
+margin-top: -10px;
+width:83%;	
+}
+
+div.dropdown-head:hover > div.dropdown-list{
+display:block;
+}
+
+.header{
+	position:sticky;
+    width: 100%;
+    top: 0.1%;
+    background-color: #404040;
+    color: white;
+	height:9%;
+	z-index:0.7;
+}
+
+span.logout {
+    float: right;
+    margin-right: 13px;
+	margin-top:13px;
+}
+
+span.login {
+    float: left;
+    margin-left: 13px;
+	margin-top:13px;
+}
+
+span.login a,span.logout a{
+  text-decoration:none;
+  color:white;
+}
+/*
+.popup_message_for_session{
+position:fixed;
+z-index:1;
+color:#F2AA4CFF;
+top:3%;
+left:45%;
+background-color:#FFFFFF;
+}*/
+
+em.panel_logo img{
+width:13%;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}

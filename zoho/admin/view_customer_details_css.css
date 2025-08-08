@@ -1,0 +1,43 @@
+body{
+font-family: "Montserrat", sans-serif;
+font-size: 14px;
+font-weight:400;
+}
+.table {
+    float: left;
+    margin-left: 50px;
+    margin-top: 25px;
+}
+table{
+margin-top:5px;
+display:block;
+border-collapse: collapse;
+}
+th,td{
+border: 1px solid #ddd;
+padding:5px 7px;
+}
+tr th{background-color: #ffffff;}
+tr:nth-child(odd) {
+background-color: #eeeeee;
+}
+button{
+background-color: #4CAF50;
+padding: 10px 20px;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+margin-left:10px;
+font-family: "Montserrat", sans-serif;
+}
+button a {color: #222;}
+a {
+    text-decoration: none;
+    color: white;
+}
+button.view {background-color: #bae1bc; color: #222222; border: 1px solid #64d968;}
+button.edit{background-color: #ace4f5; color: #222222; border: 1px solid #56C1E2;}
+button.delete {background-color: #ecb6b7; color: #222222; border: 1px solid #e96f71;}
+button.delete:hover{background-color: #e96f71;}
+button.view:hover {background-color: #69ca6c;}
+button.edit:hover{background-color: #56C1E2; }

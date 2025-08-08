@@ -1,0 +1,135 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+form{     
+ display:block;  
+margin-top:0px;
+ 
+  }
+  
+body {
+font-family: "Montserrat", sans-serif;
+}
+
+input[type=text],input[type=password]{
+    width: 100%;
+    /* margin-left: 16px; */
+    margin-bottom: 25px;
+    padding: 20px 50px;
+    border: 0px solid rgb(168, 166, 166);
+    box-sizing: border-box;
+    background: #F3F1FF;
+    font-family: "Montserrat", sans-serif;
+    color: #000 !important;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+input.email-input{
+	    background: url(../zoho/img/user_icon.png) no-repeat 15px center #F3F1FF;
+		background-size: 25px;
+}
+
+input.password-input{
+	    background: url(../zoho/img/lock_icon.png) no-repeat 15px center #F3F1FF;
+		background-size: 25px;
+		margin-bottom: 7px;
+}
+
+h3 {
+font-size:27px;
+font-weight: bold;
+color: #222222;
+text-align: center;
+text-transform: uppercase;
+margin-bottom: 20px;
+}
+
+label {
+padding: 4px 0;
+display: inline;
+font-weight: bold;
+}
+
+a.forgotpassword-txt{
+    float: right;
+    font-size: 13px;
+    color: #222;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+a.forgotpassword-txt:hover{text-decoration: underline;}
+
+input[type=submit] {
+    /* width: 90%; */
+    background-color: #56C1E2;
+    color: white;
+    padding: 20px 35px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 20px auto 0px 0px;
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+	text-transform: uppercase;
+    /* width: 90%; */
+}
+
+input[type=submit]:hover {
+background-color: #25b6e2;
+}
+
+fieldset {
+    border-color: transparent;
+}
+
+.container{
+    max-width: 35rem;
+    min-width: 30rem;
+    /* height: 42%; */
+    position: relative;
+    /* left: 35%; */
+    top: 120px;
+    margin: auto;
+    padding: 51px 90px;
+    border-radius: 5px;
+    background-color: #fff;
+    /* box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); */
+    border: 1px solid #ddd;
+    float: none;
+    vertical-align: middle;
+    align-items: center;
+}
+	
+em.master_logo{
+position:fixed;
+left:41%;
+width:20px;
+top:19%;
+}
+
+span.valid_message {
+    font-size: 12px;
+    display: block;
+    margin-left: 0 auto;
+    color: brown;
+    position: absolute;
+    top: 0px;
+    padding: 15px 0px;
+    font-weight: 600;
+    width: 67%;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+span.validation_message1, span.validation_message2{
+    font-size: 12px;
+	color:brown;   
+	 position: fixed;
+    left: 37.5%;
+	margin-top:54px;	
+}
